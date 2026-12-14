@@ -1,8 +1,0 @@
-.env
-*.db
-*.db-wal
-*.db-shm
-bot.log
-shadow_detections.jsonl
-__pycache__/
-*.pyc
